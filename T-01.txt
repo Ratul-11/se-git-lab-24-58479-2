@@ -1,0 +1,14 @@
+
+Card Serial: T-01
+
+User Story
+
+As a: Admin
+
+I want to: View an overview of graveyard activities.
+
+So that: I can monitor the whole system easily.
+
+Acceptance Criteria
+
+1. Total graves, occupied graves, available graves, pending requests, and recent activities are displayed.
